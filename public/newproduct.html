@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ajouter un nouveau porduit</title>
+</head>
+<body>
+
+  <body>
+  <nav>
+    <a href="index.html">Accueil</a> |
+    <a href="liste.html">Liste</a>
+  </nav>
+
+  <h1>Formulaire d'inscription</h1>
+
+  <!-- Le formulaire : l'utilisateur saisit des données ici -->
+  <form id="formProduct">
+    Nom :
+    <br><br>
+    <input id="name" type="text">
+    <br><br>
+
+    Price :
+    <br><br>
+    <input id="price" type="number">
+    <br><br>
+
+    Catégorie :
+    <br><br>
+    <input id="category" type="text">
+    <br><br>
+
+    Stock :
+    <br><br>
+    <input id="stock" type="number">
+    <br><br>
+
+    <!-- Le bouton submit déclenche l'événement "submit" du formulaire -->
+    <button type="submit">Ajouter</button>
+  </form>
+
+  <!-- Zone où afficher un message (succès ou erreur) -->
+  <p id="msg"></p>
+
+  <!-- On charge le fichier JavaScript après le HTML -->
+  <script src="script.js"></script>
+</body>
+</html>
